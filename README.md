@@ -95,4 +95,4 @@ Vipps MobilePay's current specifications and product documentation take preceden
 
 ## License
 
-MIT
+Apache-2.0
